@@ -1,0 +1,11 @@
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\bin\Debug\SimplePayRoll.exe.config
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\bin\Debug\SimplePayRoll.exe
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\bin\Debug\SimplePayRoll.pdb
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\studentinfo.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\SimplePayRoll.Properties.Resources.resources
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\studentinfo.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\studentinfo.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\SimplePayRoll.exe
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\SimplePayRoll.pdb
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\SimplePayRoll.exe.config
+C:\Users\hp\source\repos\SimplePayRoll\SimplePayRoll\obj\Debug\SimplePayRoll.dgvSchedule.resources
